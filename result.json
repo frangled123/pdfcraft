@@ -1,38 +1,13 @@
 {
   "repository": "frangled123/pdfcraft",
-  "source_sha": "757549999c7c8bd120773e42aa4b123dbf315944",
+  "source_sha": "b1a495f930dbf4653cc17fd8cbd0269ce69a1f49",
   "version": "0.23.3",
-  "trigger": "refs/tags/fork-release/v0.23.3-attempt.1",
-  "status": "failure",
-  "run_id": "48970652181",
+  "trigger": "refs/tags/fork-release/v0.23.3-attempt.2",
+  "status": "running",
+  "run_id": "48976988396",
   "run_attempt": "1",
-  "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48970652181",
-  "updated_utc": "2026-12-12T12:47:50.855792+00:00",
-  "steps": {
-    "source": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "inputs": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "translations": {
-      "outcome": "failure",
-      "conclusion": "failure"
-    },
-    "build": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "packages": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "release": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    }
-  },
+  "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48976988396",
+  "updated_utc": "2026-12-12T12:58:14.998721+00:00",
+  "steps": {},
   "assets": []
 }
