@@ -3,11 +3,52 @@
   "source_sha": "b1a495f930dbf4653cc17fd8cbd0269ce69a1f49",
   "version": "0.23.3",
   "trigger": "refs/tags/fork-release/v0.23.3-attempt.2",
-  "status": "running",
+  "status": "success",
   "run_id": "48976988396",
   "run_attempt": "1",
   "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48976988396",
-  "updated_utc": "2026-12-12T12:58:14.998721+00:00",
-  "steps": {},
-  "assets": []
+  "updated_utc": "2026-12-12T14:30:02.816067+00:00",
+  "steps": {
+    "source": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "inputs": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "translations": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "build": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "packages": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "release": {
+      "outcome": "success",
+      "conclusion": "success"
+    }
+  },
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 198,
+      "sha256": "5994c4f312cf1cf2463124b2b05a214476d4e6f63f0d39582f32fcab32239b49"
+    },
+    {
+      "name": "aevum-0.23.3-macos-aarch64.dmg",
+      "size": 185502927,
+      "sha256": "1e9de7d943ae5dc28711f3d234502e001f7c80400a91015bb7aaa52d6ce43964"
+    },
+    {
+      "name": "aevum-cli-0.23.3-macos-aarch64.zip",
+      "size": 67159823,
+      "sha256": "fd3082385beeeb991f90471c812cf86ce9ac16f303d25f622e0ea4b6beb88a53"
+    }
+  ]
 }
