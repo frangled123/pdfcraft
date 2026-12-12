@@ -2,12 +2,12 @@
   "repository": "frangled123/pdfcraft",
   "command": "pdfcraft",
   "app": "Aevum",
-  "version": "0.21.2",
-  "baseline": "7d57850ba6267d19b92c9f85673bd06dbbef6a94",
-  "upstream": "175992b5a2045d00cdf8a20f812ea4aac522b099",
+  "version": "0.23.2",
+  "baseline": "1078d0ec33c84613ccb66faaa8491a6e1ff0c059",
+  "upstream": "4ba163843b92d8d4f1c0dfa72b231317faa18e98",
   "rust": "1.95.0",
   "fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
-  "i18n": "575cfdef63227b14daf173b8cc87928bfdfa325e",
+  "i18n": "866aff71dd63d8369eb100b9c432b5af1400c22a",
   "artwork": [
     {
       "path": "assets/app-icon/Aevum.icon/Assets/ribbon-dark.svg",

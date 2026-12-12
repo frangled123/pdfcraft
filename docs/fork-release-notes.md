@@ -1,11 +1,15 @@
-# Aevum 0.21.2
+# Aevum 0.23.2
 
-合入上游的分屏查看与搜索改进、文档属性编辑会话、扫描/OCR 操作改进、打印色彩管理，以及渲染、遮盖、表单/XFA 和签名处理修复。补齐设置搜索、通用与界面、导航栏方向、启动检查更新、最近文件与说明等简繁中文；提交每种中文 386 行补丁，并修复启动提示早于语言初始化的问题。
+新增标签页分组、贝茨编号、扫描清理和关于窗口版本信息复制，改进 XFA 时间字段处理与页面导航。
 
-保留独立分支的原创色带图标、原生深浅色/系统着色、旧系统 ICNS、透明三色色带共用 Logo、原作者与贡献者记录。应用名称为 Aevum，自动更新与源码指向 `frangled123/pdfcraft`；命令名和文件格式保持兼容。支持 35 种界面语言（含英语）。
+本版合入 [上游 pdfcraft](https://github.com/storytold/pdfcraft/commit/4ba163843b92d8d4f1c0dfa72b231317faa18e98)，保留色带图标和三色共用标志，更新简体和繁体中文。界面可自动跟随系统语言，也可在设置中指定。本项目为独立维护的 Apple Silicon 版本，原作者与贡献者的署名和许可随包提供。
 
-采用公开仓库的标准 macOS ARM runner 实际编译，目标为 `aarch64-apple-darwin`。DMG 与 CLI ZIP 使用 ad-hoc 签名，未公证；macOS 可能要求在系统设置中确认“仍要打开”。附件提供 `SHA256SUMS.txt`。发布流程核验所有随附 Mach-O 的单 ARM 架构、严格签名、版本与源码提交、原生图标、许可证和上传后的实际字节。
+中英文界面优先使用 Mac 自带的 SF 和苹方（简体 SC、繁体 TC），缺字时自动回退。文档字体和导出排版保持原样。
 
-固定构建输入与逐文件图稿清单见 `packaging/fork/release-inputs.json`。上游历史通过合并保留，具体提交及本次构建运行链接见下方。
+## 手动升级
 
-测试范围、Linux GUI 抽查及跳过项见仓库的 `docs/fork-validation.md`。
+1. 下载 `aevum-0.23.2-macos-aarch64.dmg` 和 `SHA256SUMS.txt`，在下载目录运行 `shasum -a 256 aevum-0.23.2-macos-aarch64.dmg`，核对同名文件的摘要。
+2. 保存文档并退出 Aevum。打开 DMG，将 Aevum.app 拖入“应用程序”，确认替换旧版，再推出磁盘映像。
+3. 从“应用程序”启动，打开“关于”核对 0.23.2。本版本采用 ad-hoc 签名，未经 Apple 公证。若系统拦截，请先确认下载来源和摘要，再按 macOS“系统设置 → 隐私与安全性”中的提示选择“仍要打开”。
+
+旧版安装器会核验上游 Apple Team ID，无法用它自动替换此独立签名包。更新检查和源代码均指向 [本分支](https://github.com/frangled123/pdfcraft/tree/macos-arm64)。保留原有文档格式和 `pdfcraft-cli` 命令。

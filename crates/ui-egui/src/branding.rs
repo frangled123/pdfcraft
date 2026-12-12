@@ -100,15 +100,16 @@ mod tests {
             let Some(lang) = crate::i18n::Lang::from_code(code) else { continue };
             crate::i18n::set_current(lang);
             {
-                let mut app = crate::PdfCraftApp::new();
-                app.notify(crate::i18n::words(
-                    "PdfCraft is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.",
-                ));
-                let message = &app.toast.as_ref().unwrap().0;
+                let mut app = crate::PdfCraftApp::for_unit_tests();
+                let message =
+                    crate::i18n::words("PdfCraft is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.");
+                app.notify(message.clone());
                 assert!(message.starts_with("Aevum "), "{code}: {message}");
                 assert!(!message.contains("graphics processor"), "{code}: {message}");
                 app.notify_fmt("Couldn't open {name}: {reason}", &[("name", "PdfCraft draft.pdf"), ("reason", "OS error 13")]);
-                let message = &app.toast.as_ref().unwrap().0;
+                assert_eq!(app.posted_notices.len(), 2);
+                let message =
+                    crate::i18n::fmt(crate::i18n::t("Couldn't open {name}: {reason}"), &[("name", "PdfCraft draft.pdf"), ("reason", "OS error 13")]);
                 assert!(message.contains("PdfCraft draft.pdf"));
                 assert!(message.contains("OS error 13"));
                 assert!(!message.contains("Couldn't open"));

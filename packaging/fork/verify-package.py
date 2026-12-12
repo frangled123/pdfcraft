@@ -40,7 +40,15 @@ def binaries(directory):
 def licences(directory):
     for name in ('LICENSE-MIT', 'LICENSE-APACHE', 'NOTICE'):
         assert (directory/name).is_file(), name
-    assert list(directory.rglob('OFL-*.txt')), 'missing embedded font licences'
+    originals = list((Path(os.environ['CRAFT_FONTS_DIR'])/'fonts').glob('*/OFL.txt'))
+    assert originals, 'missing original font licences'
+    for original in originals:
+        name = 'OFL-'+original.parent.name+'.txt'
+        assert any(copy.read_bytes() == original.read_bytes() for copy in directory.rglob(name)), name
+    if spec['command'] == 'pdfcraft':
+        for model in ('text-detection', 'text-recognition'):
+            notice = directory/'models'/(model+'.onnx.LICENCE.txt')
+            assert hashlib.sha256(notice.read_bytes()).hexdigest() == '28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5'
 
 assert dmg.is_file() and archive.is_file()
 signature(dmg)

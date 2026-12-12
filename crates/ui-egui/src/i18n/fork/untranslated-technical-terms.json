@@ -7,5 +7,9 @@
   "{font}, {size} pt",
   "{n} {kind}",
   "{rule} - {status}",
-  "`{command}` {when}"
+  "`{command}` {when}",
+  "DPI",
+  "JavaScript",
+  "X",
+  "Y"
 ]
