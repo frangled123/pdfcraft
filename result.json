@@ -1,54 +1,13 @@
 {
   "repository": "frangled123/pdfcraft",
-  "source_sha": "d7516887b94d7f9d38f2e8d38901951eb49e3b06",
-  "version": "0.23.2",
-  "trigger": "refs/tags/fork-release/v0.23.2-attempt.1",
-  "status": "success",
-  "run_id": "48960941222",
+  "source_sha": "757549999c7c8bd120773e42aa4b123dbf315944",
+  "version": "0.23.3",
+  "trigger": "refs/tags/fork-release/v0.23.3-attempt.1",
+  "status": "running",
+  "run_id": "48970652181",
   "run_attempt": "1",
-  "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48960941222",
-  "updated_utc": "2026-12-12T11:36:36.853046+00:00",
-  "steps": {
-    "source": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "inputs": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "translations": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "build": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "packages": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "release": {
-      "outcome": "success",
-      "conclusion": "success"
-    }
-  },
-  "assets": [
-    {
-      "name": "SHA256SUMS.txt",
-      "size": 198,
-      "sha256": "187766d1d9c52da0bc94dd895999087e09d4dded8ca1ff558380236e3dfa4343"
-    },
-    {
-      "name": "aevum-0.23.2-macos-aarch64.dmg",
-      "size": 171895769,
-      "sha256": "b0f6d3e518f795e4a9252ce52ec8c345eac524ff1924376baf270911d9c72723"
-    },
-    {
-      "name": "aevum-cli-0.23.2-macos-aarch64.zip",
-      "size": 67159181,
-      "sha256": "d4601fabedd36f35e9730c5399fad9f4a4cb0caac021af41c5ed66a1132f3953"
-    }
-  ]
+  "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48970652181",
+  "updated_utc": "2026-12-12T11:49:34.137888+00:00",
+  "steps": {},
+  "assets": []
 }
