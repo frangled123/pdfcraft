@@ -2,7 +2,7 @@
   "repository": "frangled123/pdfcraft",
   "command": "pdfcraft",
   "app": "Aevum",
-  "version": "0.23.2",
+  "version": "0.23.3",
   "baseline": "1078d0ec33c84613ccb66faaa8491a6e1ff0c059",
   "upstream": "4ba163843b92d8d4f1c0dfa72b231317faa18e98",
   "rust": "1.95.0",
