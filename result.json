@@ -3,11 +3,36 @@
   "source_sha": "757549999c7c8bd120773e42aa4b123dbf315944",
   "version": "0.23.3",
   "trigger": "refs/tags/fork-release/v0.23.3-attempt.1",
-  "status": "running",
+  "status": "failure",
   "run_id": "48970652181",
   "run_attempt": "1",
   "run_url": "https://github.com/frangled123/pdfcraft/actions/runs/48970652181",
-  "updated_utc": "2026-12-12T11:49:34.137888+00:00",
-  "steps": {},
+  "updated_utc": "2026-12-12T12:47:50.855792+00:00",
+  "steps": {
+    "source": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "inputs": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "translations": {
+      "outcome": "failure",
+      "conclusion": "failure"
+    },
+    "build": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "packages": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "release": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    }
+  },
   "assets": []
 }
